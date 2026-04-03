@@ -1,0 +1,165 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("rasmcha.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+#question {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+.container {
+    background: rgba(68, 4, 57, 0.9);
+    border-radius: 35px;
+    width: 550px;
+    margin: 120px auto;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.25);
+    position: relative;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #007bff;
+}
+
+#soundBtn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+#levels {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.level {
+    width: 50px;
+    height: 50px;
+    margin: 6px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.unlocked { background: #4facfe; color: white; }
+.locked { background: #aaa; cursor: not-allowed; }
+.completed { background: #4caf50; color: white; }
+
+#answer {
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #4facfe;
+}
+
+#timer {
+    font-weight: bold;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ccc;
+    display: inline-block;
+    margin: 4px;
+}
+.dot.correct { background: #4caf50; }
+.dot.wrong { background: #f44336; }
+
+#finalScreen {
+    position: fixed;
+    inset: 0;
+    background-image: url("final-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.finalBox {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+/* ===== TIMER ANIMATION ===== */
+/* ================= TIMER ================= */
+#timer {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 10px auto;
+    width: 120px;
+    padding: 8px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+    transition: 
+        background-color 0.5s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* YASHIL */
+.timer-green {
+    background: #2ecc71;
+    box-shadow: 0 0 15px #2ecc71;
+    animation: pulseGreen 1s infinite;
+}
+
+/* SARIQ */
+.timer-yellow {
+    background: #f1c40f;
+    box-shadow: 0 0 15px #f1c40f;
+    animation: pulseYellow 0.8s infinite;
+}
+
+/* QIZIL */
+.timer-red {
+    background: #e74c3c;
+    box-shadow: 0 0 20px #e74c3c;
+    animation: shakeRed 0.4s infinite;
+}
+
+/* ================= ANIMATSIYALAR ================= */
+@keyframes pulseGreen {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+@keyframes pulseYellow {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+@keyframes shakeRed {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-2px); }
+    50% { transform: translateX(2px); }
+    75% { transform: translateX(-2px); }
+    100% { transform: translateX(0); }
+}

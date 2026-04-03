@@ -1,0 +1,1 @@
+<button id="restartBtn" onclick="restartGame()" style="display:none;"> Qayta boshlash 🔁 </button>
